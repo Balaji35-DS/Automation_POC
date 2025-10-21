@@ -4,6 +4,7 @@ from utilities.logger import get_logger
 
 logger = get_logger("BROWSER_SETUP")
 
+
 def get_driver():
     try:
         logger.info("Initializing Chrome WebDriver...")

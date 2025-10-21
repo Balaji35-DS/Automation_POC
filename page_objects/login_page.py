@@ -7,6 +7,7 @@ from utilities.logger import get_logger
 
 logger = get_logger("LOGIN_PAGE")
 
+
 class LoginPage(BasePage):
     def __init__(self, driver):
         super().__init__(driver)

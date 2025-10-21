@@ -15,12 +15,12 @@ def test_get_single_product_negative():
     logger.info("=== Negative: Get Non-Existing Product ===")
     response = APIHelperDummy.get_single_product(test_data["invalid_product_id"])
     logger.debug(f"Response body: {response.text}")  # More detailed info
-    if response.status_code == 404:
-        logger.warning(f"Expected failure - Product not found (status {response.status_code})")
+    if response.status_code == 400:
+        logger.warning("Expected failure - Product not found")
     else:
         logger.error(f"Unexpected response: {response.status_code}")
 
-    assert response.status_code == 404
+    assert response.status_code == 400
 
 
 @pytest.mark.api

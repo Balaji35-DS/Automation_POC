@@ -1,0 +1,10 @@
+2025-10-15 18:41:43,478 - INFO - TEST_RUNNER - ========== STARTING TEST: test_create_product_negative_missing_title ==========
+2025-10-15 18:41:43,478 - INFO - TEST_RUNNER - ========== STARTING TEST: test_get_single_product_negative ==========
+2025-10-15 18:41:43,479 - INFO - API_DUMMY_TESTS - === Negative: Create Product Missing Title ===
+2025-10-15 18:41:43,479 - INFO - API_HELPER_DUMMY - Creating product without title, price: 50
+2025-10-15 18:41:43,480 - INFO - API_DUMMY_TESTS - === Negative: Get Non-Existing Product ===
+2025-10-15 18:41:43,480 - INFO - API_HELPER_DUMMY - Fetching product with ID: 9999
+2025-10-15 18:41:44,371 - WARNING - API_DUMMY_TESTS - Expected failure - Missing title validation error
+2025-10-15 18:41:44,371 - ERROR - API_DUMMY_TESTS - Unexpected response: 404
+2025-10-15 18:41:44,474 - INFO - TEST_RUNNER - ========== FINISHED TEST: test_get_single_product_negative ==========
+2025-10-15 18:41:44,474 - INFO - TEST_RUNNER - ========== FINISHED TEST: test_create_product_negative_missing_title ==========

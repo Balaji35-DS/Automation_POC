@@ -1,0 +1,16 @@
+[flake8]
+# Ignore specific error codes if needed
+# E203 AND W503Whitespace before ':' AND# Line break before binary operator
+
+ignore = E203, W503
+
+
+# Exclude directories you don’t want to lint
+exclude =
+    .venv,
+    __pycache__,
+    build,
+    dist
+
+# Optional: set max line length (Black default is 88)
+max-line-length = 88
