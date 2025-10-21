@@ -13,7 +13,6 @@ git add .
 git commit -m "Your commit message"
 git push -u origin feature/my-branch
 
-
 #commits
 
 git commit -m "text"       # new commit with text
@@ -33,3 +32,10 @@ git branch -D <branch name>   #force delete a local branch
 git push origin --delete <branch name>  # delete a remote branch
 git branch -m <old branch name> <new branch name> rename a branch
 git branch -r # lists remote branches
+
+
+#Pytest
+pytest #run all files
+pytest -m # only marked with fixtures.
+pytest -k "keys" #only run testcases with specified words
+pytest -n 2 #run 2 parallel testcases at once

@@ -9,6 +9,7 @@ logger = get_logger("API_DUMMY_TESTS")
 with open("Test_data/api_dummy_test_data.json") as f:
     test_data = json.load(f)
 
+
 @pytest.mark.api
 def test_get_products_positive():
     logger.info("=== Positive: Get Products ===")
@@ -35,7 +36,7 @@ def test_get_single_product_positive():
     if response.status_code == 200:
         logger.info(f"Product {product_id} fetched successfully")
     else:
-        logger.error(f"Failed to fetch product {product_id}, status {response.status_code}")
-
+        logger.error(
+            f"Failed to fetch product {product_id}, status {response.status_code}"
+        )
     assert response.status_code == 200
-

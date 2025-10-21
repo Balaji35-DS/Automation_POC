@@ -1,0 +1,31 @@
+2025-10-15 18:11:38,229 - INFO - TEST_RUNNER - ========== STARTING TEST: test_invalid_credentials ==========
+2025-10-15 18:11:38,229 - INFO - TEST_RUNNER - Initializing WebDriver...
+2025-10-15 18:11:38,229 - INFO - BROWSER_SETUP - Initializing Chrome WebDriver...
+2025-10-15 18:11:39,599 - INFO - UI Negative Tests - === Starting Negative Test: Empty Credentials ===
+2025-10-15 18:11:39,600 - INFO - LOGIN_PAGE - Opening login page: https://demoqa.com/login
+2025-10-15 18:11:39,640 - INFO - UI Negative Tests - === Starting Negative Test: Invalid Password ===
+2025-10-15 18:11:39,640 - INFO - LOGIN_PAGE - Opening login page: https://demoqa.com/login
+2025-10-15 18:11:53,836 - INFO - LOGIN_PAGE - Performing login action
+2025-10-15 18:11:53,836 - INFO - BASE_PAGE - Typing into element:('id', 'userName')
+2025-10-15 18:11:53,837 - INFO - BASE_PAGE - Finding element: ('id', 'userName')
+2025-10-15 18:11:53,950 - INFO - BASE_PAGE - Typing into element:('css selector', 'input#password')
+2025-10-15 18:11:53,950 - INFO - BASE_PAGE - Finding element: ('css selector', 'input#password')
+2025-10-15 18:11:55,023 - INFO - BASE_PAGE - Clicking element: ('xpath', "//button[text()='Login']")
+2025-10-15 18:11:55,023 - INFO - BASE_PAGE - Finding element: ('xpath', "//button[text()='Login']")
+2025-10-15 18:11:55,089 - INFO - BASE_PAGE - Finding element: ('id', 'name')
+2025-10-15 18:11:55,964 - INFO - LOGIN_PAGE - Performing login action
+2025-10-15 18:11:55,965 - INFO - BASE_PAGE - Typing into element:('id', 'userName')
+2025-10-15 18:11:55,965 - INFO - BASE_PAGE - Finding element: ('id', 'userName')
+2025-10-15 18:11:56,095 - INFO - BASE_PAGE - Typing into element:('css selector', 'input#password')
+2025-10-15 18:11:56,095 - INFO - BASE_PAGE - Finding element: ('css selector', 'input#password')
+2025-10-15 18:11:56,341 - INFO - BASE_PAGE - Reading text from element: ('id', 'name') -> Invalid username or password!
+2025-10-15 18:11:56,341 - INFO - LOGIN_PAGE - Success message displayed: Invalid username or password!
+2025-10-15 18:11:56,341 - INFO - UI Negative Tests - Negative login test handled error as expected
+2025-10-15 18:11:57,189 - INFO - BASE_PAGE - Clicking element: ('xpath', "//button[text()='Login']")
+2025-10-15 18:11:57,189 - INFO - BASE_PAGE - Finding element: ('xpath', "//button[text()='Login']")
+2025-10-15 18:11:57,261 - INFO - BASE_PAGE - Finding element: ('id', 'name')
+2025-10-15 18:11:58,669 - INFO - BASE_PAGE - Reading text from element: ('id', 'name') -> Invalid username or password!
+2025-10-15 18:11:58,670 - INFO - LOGIN_PAGE - Success message displayed: Invalid username or password!
+2025-10-15 18:11:58,670 - INFO - UI Negative Tests - Negative login test handled error as expected
+2025-10-15 18:12:02,873 - INFO - TEST_RUNNER - WebDriver session ended.
+2025-10-15 18:12:02,874 - INFO - TEST_RUNNER - ========== FINISHED TEST: test_invalid_credentials ==========

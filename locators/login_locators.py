@@ -1,5 +1,6 @@
 from selenium.webdriver.common.by import By
 
+
 class LoginLocators:
     USERNAME_INPUT = (By.ID, "userName")
     PASSWORD_INPUT = (By.CSS_SELECTOR, "input#password")

@@ -1,0 +1,27 @@
+# ===========================
+#  Project Configuration
+# ===========================
+
+[project]
+name = "ui_api_automation_framework"
+version = "0.1.0"
+description = "UI and API Automation Framework in Python"
+
+# ===========================
+#  Black Formatter Settings
+# ===========================
+[tool.black]
+line-length = 88
+skip-string-normalization = false
+include = '\.pyi?$'
+exclude = '''
+/(
+    \.git
+  | \.venv
+  | build
+  | dist
+  | logs
+  |reports
+)/
+'''
+
